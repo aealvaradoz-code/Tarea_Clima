@@ -1,0 +1,16 @@
+Comparación entre Programación Tradicional y Programación Orientada a Objetos (POO)
+
+La programación tradicional se basa en funciones independientes que operan sobre datos. 
+En este caso, se utilizan funciones para ingresar temperaturas, calcular el promedio y mostrar los resultados. 
+El código es más directo y sencillo, pero puede volverse difícil de mantener si el programa crece.
+
+Por otro lado, la Programación Orientada a Objetos organiza el código en clases y métodos. 
+Se encapsula la información de cada día en objetos, lo que permite una estructura más clara y reutilizable. 
+Además, se aplican conceptos como polimorfismo y encapsulamiento, lo que mejora la seguridad y la legibilidad del código.
+
+En resumen:
+- Tradicional: más simple, útil para programas pequeños.
+- POO: más estructurado, ideal para proyectos escalables y mantenibles.
+
+Ambos enfoques cumplen el objetivo de calcular el promedio semanal del clima, 
+pero la POO ofrece ventajas en organización y reutilización del código.
